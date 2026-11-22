@@ -1,0 +1,26 @@
+<img src="https://raw.githubusercontent.com/PureTensorAI/.github/main/profile/banner.png" alt="PureTensor. Intelligence, distilled. Line art of a curve, smooth on the BF16 side and quantized to NVFP4 blocks of 16 on the other." width="100%"/>
+
+A Delaware corporation, PureTensor, Inc. ([puretensor.ai](https://puretensor.ai)) uses NVIDIA's NVFP4 format to release 4-bit quantizations of open-weight language models on [Hugging Face](https://huggingface.co/PureTensorAI). The code and inference recipes for that work are kept in this GitHub organization.
+
+### Inference recipes
+
+- [puretensor-systems](https://github.com/PureTensorAI/puretensor-systems): measured one-command recipes for running open models on RTX PRO 6000 ([puretensor.systems](https://puretensor.systems)).
+- [Ripple-65B-Preview-1x-RTX-PRO-6000](https://github.com/PureTensorAI/Ripple-65B-Preview-1x-RTX-PRO-6000): SGLang recipe for Ripple-65B Preview using NVFP4 and DFlash2 on one RTX PRO 6000.
+- [Nanbeige4.3-33B-1x-RTX-PRO-6000-MaxQ](https://github.com/PureTensorAI/Nanbeige4.3-33B-1x-RTX-PRO-6000-MaxQ): running Nanbeige4.3-33B at 325 W on one RTX PRO 6000 Max-Q.
+
+### Tools
+
+- [ptask](https://github.com/PureTensorAI/ptask): written in Rust as a single binary, this task manager provides a CLI, TUI, Telegram bot, sync API and MCP surface for agents.
+- [talax-dictation](https://github.com/PureTensorAI/talax-dictation): dictation for developers running local Whisper; it picks up your vocabulary and needs neither cloud nor subscription.
+- [puremind-mac](https://github.com/PureTensorAI/puremind-mac): gives Claude Code, Codex and Cursor one local memory stored in Markdown files belonging to you.
+- [DeepInfer](https://github.com/PureTensorAI/DeepInfer): a framework for DeepSeek model inference.
+
+### Models
+
+Open-model builds in 4-bit NVFP4 are published on Hugging Face at [huggingface.co/PureTensorAI](https://huggingface.co/PureTensorAI). Each is benchmarked against its BF16 original.
+
+---
+
+[Website](https://puretensor.ai) · [Hugging Face](https://huggingface.co/PureTensorAI) · [X](https://x.com/puretensorai) · [LinkedIn](https://www.linkedin.com/company/puretensor/)
+
+PureTensor, Inc. · Delaware, United States
