@@ -1,4 +1,7 @@
-<img src="https://raw.githubusercontent.com/PureTensorAI/.github/main/profile/banner.png" alt="PureTensor. Intelligence, distilled. Line art of a curve, smooth on the BF16 side and quantized to NVFP4 blocks of 16 on the other." width="100%"/>
+<p>
+  <a href="https://raw.githubusercontent.com/PureTensorAI/.github/main/profile/banner-light.png?v=2#gh-light-mode-only"><img src="https://raw.githubusercontent.com/PureTensorAI/.github/main/profile/banner-light.png?v=2#gh-light-mode-only" alt="PureTensor. Intelligence, distilled. Line art of a curve, smooth on the BF16 side and quantized to NVFP4 blocks of 16 on the other." width="100%"></a>
+  <a href="https://raw.githubusercontent.com/PureTensorAI/.github/main/profile/banner.png?v=2#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/PureTensorAI/.github/main/profile/banner.png?v=2#gh-dark-mode-only" alt="PureTensor. Intelligence, distilled. Line art of a curve, smooth on the BF16 side and quantized to NVFP4 blocks of 16 on the other." width="100%"></a>
+</p>
 
 A Delaware corporation, PureTensor, Inc. ([puretensor.ai](https://puretensor.ai)) uses NVIDIA's NVFP4 format to release 4-bit quantizations of open-weight language models on [Hugging Face](https://huggingface.co/PureTensorAI). The code and inference recipes for that work are kept in this GitHub organization.
 
