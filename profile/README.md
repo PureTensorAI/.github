@@ -29,7 +29,6 @@ Four **Ceph** hosts (arx1–arx4) provide about 173 TiB of raw storage across 20
 
 - [ptask](https://github.com/PureTensorAI/ptask): written in Rust as a single binary, this task manager provides a CLI, TUI, Telegram bot, sync API and MCP surface for agents.
 - [talax-dictation](https://github.com/PureTensorAI/talax-dictation): dictation for developers running local Whisper; it picks up your vocabulary and needs neither cloud nor subscription.
-- [puremind-mac](https://github.com/PureTensorAI/puremind-mac): gives Claude Code, Codex and Cursor one local memory stored in Markdown files belonging to you.
 - [DeepInfer](https://github.com/PureTensorAI/DeepInfer): a framework for DeepSeek model inference.
 
 ### Models
