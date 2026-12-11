@@ -3,37 +3,27 @@
   <a href="https://raw.githubusercontent.com/PureTensorAI/.github/main/profile/banner.png?v=2#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/PureTensorAI/.github/main/profile/banner.png?v=2#gh-dark-mode-only" alt="PureTensor. Intelligence, distilled. Line art of a curve, smooth on the BF16 side and quantized to NVFP4 blocks of 16 on the other." width="100%"></a>
 </p>
 
-A Delaware corporation, PureTensor, Inc. ([puretensor.ai](https://puretensor.ai)) uses NVIDIA's NVFP4 format to release 4-bit quantizations of open-weight language models on [Hugging Face](https://huggingface.co/PureTensorAI). The code and inference recipes for that work are kept in this GitHub organization.
+PureTensor is a research lab building pureWRIGHT, an agentic system for the enterprise. pureBOT does the work. pureMIND remembers everything. pureMEND repairs what breaks. The three parts share one memory, a durable record of plain files under version control with source and trust on every entry. They also share one approval policy across allow, approve and deny classes, where approvals wait for a named person. pureWRIGHT is deployed inside the customer's boundary, on hardware or cloud accounts they control. It works with open models, a frontier model through their own account, or both. The lab runs its own company on it and publishes what it measures, including the failures.
 
-### Inference recipes
+### Research
 
-- [puretensor-systems](https://github.com/PureTensorAI/puretensor-systems): measured one-command recipes for running open models on RTX PRO 6000 ([puretensor.systems](https://puretensor.systems)).
-- [Ripple-65B-Preview-1x-RTX-PRO-6000](https://github.com/PureTensorAI/Ripple-65B-Preview-1x-RTX-PRO-6000): SGLang recipe for Ripple-65B Preview using NVFP4 and DFlash2 on one RTX PRO 6000.
-- [Nanbeige4.3-33B-1x-RTX-PRO-6000-MaxQ](https://github.com/PureTensorAI/Nanbeige4.3-33B-1x-RTX-PRO-6000-MaxQ): running Nanbeige4.3-33B at 325 W on one RTX PRO 6000 Max-Q.
+- **Autonomy (pureBOT)**: [Click Accuracy Picks the Wrong Browser Agent](https://puretensor.ai/blog/click-accuracy-picks-the-wrong-browser-agent) · [The Harness Is Part of the Model](https://puretensor.ai/blog/the-harness-is-part-of-the-model) · [A whole agent on one graphics card](https://puretensor.ai/blog/a-whole-agent-on-one-graphics-card)
+- **Memory (pureMIND)**: [A Memory Layer With External Anchors](https://puretensor.ai/blog/memory-layer-with-external-anchors) · [Markdown Is Sovereign, Postgres Is a Cache](https://puretensor.ai/blog/sovereign-agent-memory-substrate) · [Both Stacks Retrieve, Neither Is Safe](https://puretensor.ai/blog/both-stacks-retrieve-neither-is-safe-memory-head-to-head-poisoning)
+- **Self-repair (pureMEND)**: [An Immune System for a GPU Cluster](https://puretensor.ai/blog/immune-system-reflex-arc)
 
-### Compute and storage
-
-PureTensor runs quantization and inference on six 96 GB NVIDIA RTX PRO 6000 Blackwell GPUs. A 400 GbE link joins the two GPU hosts, which have 576 GB of VRAM between them.
-
-| Node | Hardware | Role |
-| --- | --- | --- |
-| **TensorCore** | 32-core Threadripper PRO 9975WX · 512 GB system RAM | 4× RTX PRO 6000 Blackwell Max-Q · 384 GB VRAM |
-| **fox0** | 32-core Threadripper 7970X · 256 GB system RAM | 2× RTX PRO 6000 Blackwell Workstation Edition · 192 GB VRAM |
-| **fox1** | 64-core EPYC 7713 · 512 GB system RAM | CPU compute for Ray and K3s workloads |
-
-Four **Ceph** hosts (arx1–arx4) provide about 173 TiB of raw storage across 20 OSDs. CephFS supplies shared files and RBD supplies block volumes.
-
-**K3s** runs on 17 of the fleet’s 20 hosts. Three nodes run the control plane. The 14 workers comprise the three compute hosts above, the four Ceph hosts, six X11 nodes and coldiron. A separate remote host and two cloud web servers round out the fleet.
+All papers: [puretensor.ai/lab](https://puretensor.ai/lab)
 
 ### Tools
 
-- [ptask](https://github.com/PureTensorAI/ptask): written in Rust as a single binary, this task manager provides a CLI, TUI, Telegram bot, sync API and MCP surface for agents.
-- [talax-dictation](https://github.com/PureTensorAI/talax-dictation): dictation for developers running local Whisper; it picks up your vocabulary and needs neither cloud nor subscription.
-- [DeepInfer](https://github.com/PureTensorAI/DeepInfer): a framework for DeepSeek model inference.
+- [ptask](https://github.com/PureTensorAI/ptask): single-binary task manager for people and agents (Rust), with CLI, TUI, sync API and an MCP surface.
+- [talax-dictation](https://github.com/PureTensorAI/talax-dictation): on-device developer dictation that learns your vocabulary.
+- [DeepInfer](https://github.com/PureTensorAI/DeepInfer): inference framework for DeepSeek models.
 
 ### Models
 
-Open-model builds in 4-bit NVFP4 are published on Hugging Face at [huggingface.co/PureTensorAI](https://huggingface.co/PureTensorAI). Each is benchmarked against its BF16 original.
+4-bit NVFP4 builds of open-weight models on [Hugging Face](https://huggingface.co/PureTensorAI), each made from the authors' official BF16 weights and tested against BF16. Recipes: [puretensor-systems](https://github.com/PureTensorAI/puretensor-systems).
+
+The work is measured on a fleet the lab owns and operates (NVIDIA Blackwell, Ceph, Kubernetes), with compute in the UK and disaster recovery in Iceland.
 
 ---
 
