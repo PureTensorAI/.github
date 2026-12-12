@@ -1,9 +1,25 @@
 <p>
-  <a href="https://raw.githubusercontent.com/PureTensorAI/.github/main/profile/observatory-day.webp#gh-light-mode-only"><img src="https://raw.githubusercontent.com/PureTensorAI/.github/main/profile/observatory-day.webp#gh-light-mode-only" width="100%" alt="PureTensor. An illustrated observatory on a basalt cliff above a glacial river."></a>
-  <a href="https://raw.githubusercontent.com/PureTensorAI/.github/main/profile/observatory-night.webp#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/PureTensorAI/.github/main/profile/observatory-night.webp#gh-dark-mode-only" width="100%" alt="PureTensor. An illustrated observatory under the northern lights on a moonlit basalt cliff."></a>
+  <picture>
+    <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/PureTensorAI/.github/main/profile/puretensor-mobile.webp">
+    <img src="https://raw.githubusercontent.com/PureTensorAI/.github/main/profile/puretensor.webp" width="100%" alt="PureTensor. Six NVIDIA Blackwell GPUs, 576 GB of total VRAM and a 400 GbE RDMA network.">
+  </picture>
 </p>
 
-**PureTensor** is the research lab behind [pureWRIGHT](https://puretensor.ai), a system of agents that share one memory and one approval policy. We use it to run PureTensor and publish our results, including the failures.
+**PureTensor** is the research lab behind [pureWRIGHT](https://puretensor.ai), a system of agents that share one memory and one approval policy. We use it to run our company and [publish our results](https://puretensor.ai/lab), including the failures.
+
+## Infrastructure
+
+We quantise and run models on six NVIDIA RTX PRO 6000 Blackwell GPUs in the UK. At 96 GB per card, that’s 576 GB of VRAM across two hosts connected by 400 GbE. Our disaster recovery site is in Iceland.
+
+| Host | Hardware and role |
+| :--- | :--- |
+| **TensorCore** | 4 × RTX PRO 6000 Max‑Q (384 GB VRAM) · 32‑core Threadripper PRO 9975WX · 512 GB RAM |
+| **fox0** | 2 × RTX PRO 6000 Workstation Edition (192 GB VRAM) · 32‑core Threadripper 7970X · 256 GB RAM |
+| **fox1** | 64‑core EPYC 7713 · 512 GB RAM · CPU compute for Ray and K3s |
+
+**Ceph** provides about 173 TiB of raw storage across 20 OSDs on four hosts (arx1–arx4). We use CephFS for shared files and RBD for block volumes.
+
+**Kubernetes (K3s)** runs on 17 of our 20 hosts. Three nodes run the control plane. The 14 workers are the three compute hosts, four Ceph hosts, six X11 nodes and coldiron. The remaining three hosts are a remote server and two cloud web servers.
 
 ## Inside pureWRIGHT
 
@@ -41,8 +57,6 @@ We test our [4-bit NVFP4 models on Hugging Face](https://huggingface.co/PureTens
 Run pureWRIGHT on hardware or cloud accounts you control. Use open models, a frontier model through your own account, or both.
 
 You decide which actions an agent can take, which need a named person’s approval and which are off limits.
-
-Our lab runs NVIDIA Blackwell GPUs, Ceph and Kubernetes in the UK, with disaster recovery in Iceland.
 
 </details>
 
